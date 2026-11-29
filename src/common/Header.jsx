@@ -6,7 +6,7 @@ import { IoMdClose } from "react-icons/io";
 function Header() {
     // let show = false
     const [show, setShow] = useState(false)
-    console.log(show);
+    // console.log(show);
 
     const name = "Mishty Rani"
 
