@@ -9,11 +9,13 @@ import MainLayout from './layouts/MainLayout'
 import './index.css'
 import LearnUseState from './Learn-useState'
 import Students from './Students'
+import DoorLock from './DoorLock'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
       <Routes>
+        <Route path="/door-lock" element={<DoorLock />} />
         <Route element={<MainLayout/>}>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />

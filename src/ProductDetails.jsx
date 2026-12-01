@@ -5,7 +5,6 @@ import { useEffect, useState } from "react";
 
 function ProductDetails() {
     const [product, setProduct] = useState({})
-    console.log("🚀 ~ ProductDetails ~ product:", product)
     const params = useParams();
     console.log(params.id);
 

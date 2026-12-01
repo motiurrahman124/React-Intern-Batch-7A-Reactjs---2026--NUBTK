@@ -1,0 +1,171 @@
+.door-lock-page {
+  min-height: 100vh;
+  padding: 2px;
+  box-sizing: border-box;
+  background: #101827;
+  color: #172b49;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.door-lock-card {
+  min-height: calc(100vh - 7px);
+  box-sizing: border-box;
+  padding: 40px;
+  border-radius: 30px;
+  background: #fff;
+}
+
+.door-lock-content {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.door-lock-badge {
+  position: relative;
+  display: grid;
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 28px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e1e7ff;
+  color: #101010;
+}
+
+.door-lock-large-icon {
+  width: 46px;
+  height: 50px;
+  color: #101010;
+}
+
+.door-lock-key {
+  position: absolute;
+  top: 36px;
+  left: 53px;
+  width: 18px;
+  height: 18px;
+  color: #f7b500;
+  transform: rotate(45deg);
+}
+
+.door-lock-content h1 {
+  margin: 0;
+  color: #172b49;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.door-lock-subtitle {
+  margin: 12px 0 32px;
+  color: #64748b;
+  font-size: 20px;
+}
+
+.door-lock-status {
+  display: flex;
+  min-height: 60px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 16px;
+  background: #f1f5f9;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.door-lock-status-icon {
+  width: 20px;
+  height: 24px;
+  color: #f7b500;
+}
+
+.door-lock-form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 32px;
+  text-align: left;
+}
+
+.door-lock-form label {
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.door-lock-form input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 68px;
+  padding: 0 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 15px;
+  outline: none;
+  color: #172b49;
+  font: inherit;
+  font-size: 20px;
+  text-align: center;
+}
+
+.door-lock-form input::placeholder {
+  color: #94a3b8;
+  opacity: 1;
+}
+
+.door-lock-form input:focus {
+  border-color: #5145e8;
+  box-shadow: 0 0 0 3px rgb(81 69 232 / 15%);
+}
+
+.door-lock-form input:disabled {
+  background: #f8fafc;
+}
+
+.door-lock-form button {
+  display: flex;
+  min-height: 61px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+  border: 0;
+  border-radius: 15px;
+  background: #5044e8;
+  box-shadow: 0 9px 16px rgb(15 23 42 / 12%);
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.door-lock-form button:hover {
+  background: #4338ca;
+}
+
+.door-lock-form button:focus-visible {
+  outline: 3px solid #172b49;
+  outline-offset: 3px;
+}
+
+.door-lock-button-icon {
+  width: 22px;
+  height: 25px;
+  color: #ffc928;
+}
+
+@media (max-width: 520px) {
+  .door-lock-card {
+    padding: 40px 24px;
+  }
+
+  .door-lock-content h1 {
+    font-size: 30px;
+  }
+
+  .door-lock-subtitle {
+    font-size: 18px;
+  }
+}

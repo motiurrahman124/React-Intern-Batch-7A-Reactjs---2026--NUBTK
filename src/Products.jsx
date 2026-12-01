@@ -4,10 +4,8 @@ import { Link } from "react-router";
 
 
 function Products() {
-
     const [totalProducts, setTotalProducts] = useState(0)
     const [products, setProducts] = useState([])
-    console.log("🚀 ~ Products ~ products:", products)
 
     useEffect(() => {   
         fetch('https://dummyjson.com/products')
